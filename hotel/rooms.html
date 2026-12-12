@@ -1,0 +1,301 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooms - Luxury Hotel</title>
+    <link rel="stylesheet" href="sfaqe1.css">
+</head>
+<body>
+
+    
+    <div class="div1">
+        <header>
+            <nav>
+                <a href="./home.html">Home</a>
+            <a href="./rooms.html">Rooms</a>
+            <a href="./menu.html">Menu</a>
+            <a href="./galery.html">Gallery</a>
+            <a href="./contact.html">Contact Us</a>
+            </nav>
+        </header>
+    </div>
+
+    
+    <section class="rooms-hero">
+        <h1>Our Luxury Rooms</h1>
+        <p>Find the perfect room for your unforgettable stay.</p>
+    </section>
+
+   
+    <section class="rooms-page">
+
+        <h2>Choose Your Room</h2>
+        <p class="rooms-intro">
+            Explore our comfortable rooms and choose the one
+            that best suits your needs.
+        </p>
+
+        <div class="rooms-grid">
+
+           
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=700" alt="Standard Room">
+                <div class="room-info">
+                    <h3>Standard Room</h3>
+                    <p>Comfortable room with modern design.</p>
+                    <h4>€80 / Night</h4>
+                    <button onclick="hapRezervimin('Standard Room', 80)">Book Now</button>
+                </div>
+            </div>
+
+            
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=700" alt="Deluxe Room">
+                <div class="room-info">
+                    <h3>Deluxe Room</h3>
+                    <p>Elegant room with extra comfort.</p>
+                    <h4>€120 / Night</h4>
+                    <button onclick="hapRezervimin('Deluxe Room', 120)">Book Now</button>
+                </div>
+            </div>
+
+            
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=700" alt="Luxury Suite">
+                <div class="room-info">
+                    <h3>Luxury Suite</h3>
+                    <p>Premium room with luxury experience.</p>
+                    <h4>€180 / Night</h4>
+                    <button onclick="hapRezervimin('Luxury Suite', 180)">Book Now</button>
+                </div>
+            </div>
+
+            
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=700" alt="Executive Room">
+                <div class="room-info">
+                    <h3>Executive Room</h3>
+                    <p>A stylish room with a spacious and relaxing interior.</p>
+                    <h4>€150 / Night</h4>
+                    <button onclick="hapRezervimin('Executive Room', 150)">Book Now</button>
+                </div>
+            </div>
+
+            
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=700" alt="Family Room">
+                <div class="room-info">
+                    <h3>Family Room</h3>
+                    <p>A spacious room designed for comfortable family stays.</p>
+                    <h4>€160 / Night</h4>
+                    <button onclick="hapRezervimin('Family Room', 160)">Book Now</button>
+                </div>
+            </div>
+
+            
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1591088398332-8a7791972843?w=700" alt="Superior Room">
+                <div class="room-info">
+                    <h3>Superior Room</h3>
+                    <p>Modern design with beautiful details and extra space.</p>
+                    <h4>€130 / Night</h4>
+                    <button onclick="hapRezervimin('Superior Room', 130)">Book Now</button>
+                </div>
+            </div>
+
+            
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1601918774946-25832a4be0d6?w=700" alt="Romantic Room">
+                <div class="room-info">
+                    <h3>Romantic Room</h3>
+                    <p>A beautiful room for couples and special moments.</p>
+                    <h4>€140 / Night</h4>
+                    <button onclick="hapRezervimin('Romantic Room', 140)">Book Now</button>
+                </div>
+            </div>
+
+            
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=700" alt="Premium Room">
+                <div class="room-info">
+                    <h3>Premium Room</h3>
+                    <p>An elegant space with premium furniture and comfort.</p>
+                    <h4>€170 / Night</h4>
+                    <button onclick="hapRezervimin('Premium Room', 170)">Book Now</button>
+                </div>
+            </div>
+
+            
+            <div class="room-card">
+                <img src="https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?w=700" alt="Royal Suite">
+                <div class="room-info">
+                    <h3>Royal Suite</h3>
+                    <p>Our exclusive suite for a truly luxurious experience.</p>
+                    <h4>€220 / Night</h4>
+                    <button onclick="hapRezervimin('Royal Suite', 220)">Book Now</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    
+    <section class="booking-section" id="bookingSection">
+
+        <h2>Book Your Room</h2>
+        <p>Complete the form below to request your reservation.</p>
+
+        <div class="booking-box">
+
+            <h3 id="selectedRoom">Selected Room</h3>
+            <p id="roomPrice"></p>
+
+            <form id="bookingForm">
+
+                <label for="guestName">Full Name</label>
+                <input type="text" id="guestName" placeholder="Enter your full name" required>
+
+                <label for="guestEmail">Email Address</label>
+                <input type="email" id="guestEmail" placeholder="Enter your email" required>
+
+                <label for="checkIn">Check-in Date</label>
+                <input type="date" id="checkIn" required>
+
+                <label for="checkOut">Check-out Date</label>
+                <input type="date" id="checkOut" required>
+
+                <label for="guests">Number of Guests</label>
+                <select id="guests" required>
+                    <option value="1">1 Guest</option>
+                    <option value="2">2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                </select>
+
+                <div class="booking-total">
+                    <p id="totalPrice">Total Price: €0</p>
+                </div>
+
+                <button type="submit">Confirm Reservation</button>
+
+                <p id="bookingMessage"></p>
+
+            </form>
+        </div>
+    </section>
+
+    
+    <footer class="contact-footer">
+        <h2>Luxury Hotel</h2>
+        <p>Experience comfort, elegance and unforgettable moments.</p>
+        <p>We look forward to welcoming you!</p>
+        <p>© 2026 Luxury Hotel. All Rights Reserved.</p>
+    </footer>
+
+    
+    <script>
+
+        let dhomaZgjedhur = "";
+        let cmimiDhoma = 0;
+
+        const bookingSection = document.getElementById("bookingSection");
+        const checkIn = document.getElementById("checkIn");
+        const checkOut = document.getElementById("checkOut");
+        const totalPrice = document.getElementById("totalPrice");
+
+        function hapRezervimin(emri, cmimi) {
+
+            dhomaZgjedhur = emri;
+            cmimiDhoma = cmimi;
+
+            document.getElementById("selectedRoom").textContent =
+                "You selected: " + emri;
+
+            document.getElementById("roomPrice").textContent =
+                "Price: €" + cmimi + " per night";
+
+            document.getElementById("bookingMessage").textContent = "";
+
+            bookingSection.style.display = "block";
+
+            bookingSection.scrollIntoView({
+                behavior: "smooth"
+            });
+
+            llogaritCmimin();
+        }
+
+        function llogaritCmimin() {
+
+            const hyrja = new Date(checkIn.value);
+            const dalja = new Date(checkOut.value);
+
+            const netet = (dalja - hyrja) / (1000 * 60 * 60 * 24);
+
+            if (checkIn.value && checkOut.value && netet > 0) {
+
+                const totali = netet * cmimiDhoma;
+
+                totalPrice.textContent =
+                    "Total Price: €" + totali;
+
+            } else {
+
+                totalPrice.textContent = "Total Price: €0";
+
+            }
+        }
+
+        checkIn.addEventListener("change", function() {
+
+            checkOut.min = checkIn.value;
+
+            if (checkOut.value && checkOut.value <= checkIn.value) {
+                checkOut.value = "";
+            }
+
+            llogaritCmimin();
+
+        });
+
+        checkOut.addEventListener("change", llogaritCmimin);
+
+        document.getElementById("bookingForm").addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const hyrja = new Date(checkIn.value);
+            const dalja = new Date(checkOut.value);
+
+            const netet = (dalja - hyrja) / (1000 * 60 * 60 * 24);
+
+            if (!dhomaZgjedhur) {
+                return;
+            }
+
+            if (!checkIn.value || !checkOut.value || netet <= 0) {
+                document.getElementById("bookingMessage").textContent =
+                    "Please select a valid check-in and check-out date.";
+
+                return;
+            }
+
+            const totali = netet * cmimiDhoma;
+
+            document.getElementById("bookingMessage").textContent =
+                "Thank you, " +
+                document.getElementById("guestName").value +
+                "! Your reservation request for " +
+                dhomaZgjedhur +
+                " has been completed. Total: €" + totali;
+
+            document.getElementById("bookingMessage").style.color = "green";
+
+        });
+
+    </script>
+
+</body>
+</html>
