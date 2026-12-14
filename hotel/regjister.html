@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Hotel - Register</title>
+    <link rel="stylesheet" href="sfaqe1.css">
+</head>
+<body>
+
+
+
+<section class="auth-section">
+
+    <div class="auth-box">
+
+        <h2>Create Account</h2>
+        <p>Join Luxury Hotel and enjoy your stay</p>
+
+        <form id="registerForm">
+
+            <label>Full Name</label>
+            <input type="text" id="regName"
+                   placeholder="Enter your full name" required>
+
+            <label>Email Address</label>
+            <input type="email" id="regEmail"
+                   placeholder="Enter your email" required>
+
+            <label>Password</label>
+            <input type="password" id="regPassword"
+                   placeholder="Create password" minlength="6" required>
+
+            <button type="button" class="show-password"
+                    data-target="regPassword">
+                Show Password
+            </button>
+
+            <label>Confirm Password</label>
+            <input type="password" id="confirmPassword"
+                   placeholder="Confirm password" required>
+
+            <button type="button" class="show-password"
+                    data-target="confirmPassword">
+                Show Password
+            </button>
+
+            <label>Type of Guest</label>
+            <select id="guestType" required>
+                <option value="">Select guest type</option>
+                <option value="Individual">Individual</option>
+                <option value="Couple">Couple</option>
+                <option value="Family">Family</option>
+                <option value="Business">Business</option>
+            </select>
+
+            <label>Gender</label>
+
+            <div class="radio-options">
+                <label>
+                    <input type="radio" name="gender" value="Male" required>
+                    Male
+                </label>
+
+                <label>
+                    <input type="radio" name="gender" value="Female">
+                    Female
+                </label>
+
+                <label>
+                    <input type="radio" name="gender" value="Other">
+                    Other
+                </label>
+            </div>
+
+            <label class="terms">
+                <input type="checkbox" id="terms" required>
+                I accept the terms and conditions.
+            </label>
+
+            <button type="submit">CREATE ACCOUNT</button>
+
+            <p id="registerMessage"></p>
+
+        </form>
+
+        <p class="auth-link">
+            Already have an account?
+            <a href="login.html">Login here</a>
+        </p>
+
+        <a href="home.html">Back to Home</a>
+
+    </div>
+
+</section>
+
+<script src="auth.js"></script>
+
+</body>
+</html>

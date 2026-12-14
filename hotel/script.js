@@ -119,6 +119,144 @@ const form = document.getElementById("contactForm");
 
         });
 
-        
+
+// SHOW / HIDE PASSWORD
+
+const passwordButtons = document.querySelectorAll(".show-password");
+
+passwordButtons.forEach(function(button) {
+
+    button.addEventListener("click", function() {
+
+        const inputId = button.getAttribute("data-target");
+        const passwordInput = document.getElementById(inputId);
+
+        if (passwordInput.type === "password") {
+            passwordInput.type = "text";
+            button.textContent = "Hide Password";
+        } else {
+            passwordInput.type = "password";
+            button.textContent = "Show Password";
+        }
+
+    });
+
+});
+
+
+// REGISTER
+
+const registerForm = document.getElementById("registerForm");
+
+if (registerForm) {
+
+    registerForm.addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        const emri = document.getElementById("regName").value.trim();
+        const email = document.getElementById("regEmail").value.trim().toLowerCase();
+        const password = document.getElementById("regPassword").value;
+        const confirmPassword = document.getElementById("confirmPassword").value;
+        const guestType = document.getElementById("guestType").value;
+
+        const gender = document.querySelector('input[name="gender"]:checked').value;
+
+        const message = document.getElementById("registerMessage");
+
+        if (password !== confirmPassword) {
+            message.textContent = "Passwords do not match!";
+            message.style.color = "red";
+            return;
+        }
+
+        let users = JSON.parse(localStorage.getItem("hotelUsers")) || [];
+
+        const ekziston = users.find(function(user) {
+            return user.email === email;
+        });
+
+        if (ekziston) {
+            message.textContent = "This email is already registered!";
+            message.style.color = "red";
+            return;
+        }
+
+        const user = {
+            name: emri,
+            email: email,
+            password: password,
+            guestType: guestType,
+            gender: gender
+        };
+
+        users.push(user);
+
+        localStorage.setItem("hotelUsers", JSON.stringify(users));
+
+        message.textContent = "Registration successful! You can now login.";
+        message.style.color = "green";
+
+        registerForm.reset();
+
+    });
+
+}
+
+
+// LOGIN
+
+const loginForm = document.getElementById("loginForm");
+
+if (loginForm) {
+
+    loginForm.addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        const email = document.getElementById("loginEmail").value.trim().toLowerCase();
+        const password = document.getElementById("loginPassword").value;
+
+        const message = document.getElementById("loginMessage");
+
+        let users = JSON.parse(localStorage.getItem("hotelUsers")) || [];
+
+        const user = users.find(function(u) {
+            return u.email === email && u.password === password;
+        });
+
+        if (user) {
+
+            const userInfo = {
+                name: user.name,
+                email: user.email
+            };
+
+            localStorage.setItem("loggedInUser", JSON.stringify(userInfo));
+
+            if (document.getElementById("rememberMe").checked) {
+                localStorage.setItem("rememberedEmail", email);
+            } else {
+                localStorage.removeItem("rememberedEmail");
+            }
+
+            message.textContent = "Login successful! Welcome " + user.name;
+            message.style.color = "green";
+
+            setTimeout(function() {
+                window.location.href = "faqe1.html";
+            }, 1000);
+
+        } else {
+
+            message.textContent = "Incorrect email or password!";
+            message.style.color = "red";
+
+        }
+
+    });
+
+}
+
 
 
