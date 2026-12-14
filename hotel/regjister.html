@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,8 +8,6 @@
     <link rel="stylesheet" href="sfaqe1.css">
 </head>
 <body>
-
-
 
 <section class="auth-section">
 
@@ -46,18 +44,10 @@
                 Show Password
             </button>
 
-            <label>Type of Guest</label>
-            <select id="guestType" required>
-                <option value="">Select guest type</option>
-                <option value="Individual">Individual</option>
-                <option value="Couple">Couple</option>
-                <option value="Family">Family</option>
-                <option value="Business">Business</option>
-            </select>
-
             <label>Gender</label>
 
-            <div class="radio-options">
+            <div class="radio-options" style="display: flex; align-items: center; gap: 25px; margin: 10px 0 15px;">
+
                 <label>
                     <input type="radio" name="gender" value="Male" required>
                     Male
@@ -72,12 +62,19 @@
                     <input type="radio" name="gender" value="Other">
                     Other
                 </label>
+
             </div>
 
-            <label class="terms">
-                <input type="checkbox" id="terms" required>
-                I accept the terms and conditions.
-            </label>
+            <div style="display: flex; align-items: center; gap: 8px; margin: 15px 0;">
+
+                <input type="checkbox" id="terms" required
+                       style="width: 16px; height: 16px;">
+
+                <label for="terms">
+                    I accept the terms and conditions.
+                </label>
+
+            </div>
 
             <button type="submit">CREATE ACCOUNT</button>
 
@@ -100,3 +97,4 @@
 
 </body>
 </html>
+```

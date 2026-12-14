@@ -1,0 +1,366 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #f8f6f1;
+    color: #26231f;
+}
+
+/* HEADER */
+
+header {
+    height: 100px;
+    padding: 15px 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #171613;
+}
+
+.logo {
+    color: #d5b77b;
+    font-size: 25px;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: white;
+}
+
+.logo small {
+    display: block;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    letter-spacing: 5px;
+    margin-top: 7px;
+    color: #b8a47f;
+}
+
+.header-right {
+    color: #d5b77b;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+/* HERO */
+
+.hero {
+    height: 690px;
+    background-image: url("https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1800");
+    background-position: center;
+    background-size: cover;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(12, 12, 10, 0.85),
+        rgba(12, 12, 10, 0.35)
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    color: white;
+    max-width: 750px;
+}
+
+.welcome {
+    color: #d5b77b;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+.gold-line {
+    width: 65px;
+    height: 2px;
+    background-color: #d5b77b;
+    margin-bottom: 30px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    font-weight: normal;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #d5b77b;
+    font-style: italic;
+}
+
+.hero-description {
+    max-width: 510px;
+    color: #e0ddd6;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.gold-button {
+    display: inline-block;
+    padding: 17px 32px;
+    background-color: #c5a46d;
+    color: #171613;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.gold-button:hover {
+    background-color: #e0c797;
+    transform: translateY(-3px);
+}
+
+.hero-bottom {
+    position: absolute;
+    bottom: 25px;
+    left: 10%;
+    right: 10%;
+    display: flex;
+    justify-content: space-between;
+    color: #d5b77b;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+
+.about {
+    display: flex;
+    align-items: center;
+    gap: 65px;
+    padding: 100px 10%;
+    background-color: #ffffff;
+}
+
+.about-image {
+    width: 50%;
+}
+
+.about-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+}
+
+.about-content {
+    width: 50%;
+}
+
+.subtitle {
+    color: #b08d57;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.about-content h2 {
+    font-size: 38px;
+    font-weight: normal;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.about-content > p:not(.subtitle) {
+    color: #777;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.text-link {
+    color: #b08d57;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.services {
+    background-color: #f7f5f1;
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: 35px;
+    font-weight: normal;
+    margin-bottom: 45px;
+}
+
+.service-container {
+    display: flex;
+    gap: 25px;
+}
+
+.service {
+    background-color: white;
+    padding: 40px 25px;
+    flex: 1;
+    border-bottom: 3px solid #b08d57;
+    transition: 0.3s;
+}
+
+.service:hover {
+    transform: translateY(-5px);
+}
+
+.service h3 {
+    color: #b08d57;
+    font-size: 21px;
+    font-weight: normal;
+    margin-bottom: 18px;
+}
+
+.service p {
+    color: #777;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* BOOKING */
+
+.booking {
+    padding: 85px 20px;
+    text-align: center;
+    background-color: #252525;
+    color: white;
+}
+
+.booking p {
+    color: #b08d57;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.booking h2 {
+    font-size: 35px;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #b08d57;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #8e7043;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #171717;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h3 {
+    color: #b08d57;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+footer p {
+    color: #aaa;
+    font-size: 13px;
+}
+
+.copyright {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #444;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 15px 5%;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .header-right {
+        font-size: 9px;
+    }
+
+    .hero {
+        height: 570px;
+        padding: 0 7%;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero-bottom {
+        left: 7%;
+        right: 7%;
+        font-size: 8px;
+    }
+
+    .about {
+        flex-direction: column;
+        padding: 60px 7%;
+        gap: 35px;
+    }
+
+    .about-image,
+    .about-content {
+        width: 100%;
+    }
+
+    .services {
+        padding: 70px 7%;
+    }
+
+    .service-container {
+        flex-direction: column;
+    }
+
+    .services h2,
+    .booking h2 {
+        font-size: 28px;
+    }
+}
